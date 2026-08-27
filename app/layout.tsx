@@ -16,8 +16,15 @@ export default function RootLayout({
 }) {
   return (
     <html lang="ko">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;600;700;800;900&display=swap"
+          rel="stylesheet"
+        />
+      </head>
       <body>
-        <div className="max-w-5xl mx-auto px-4 py-6">{children}</div>
+        <div className="max-w-3xl mx-auto px-6 py-10">{children}</div>
       </body>
     </html>
   );
