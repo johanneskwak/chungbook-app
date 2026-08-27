@@ -62,6 +62,7 @@ export interface JobData {
   universities: string[];
   curriculum: Record<string, string[]>;
   certificates: string[];
+  experience: string[];
   internships: string[];
   steps: string[];
 }
@@ -80,7 +81,8 @@ export const JOBS_DATA: Record<string, JobData> = {
       "3학년": ["고급 프로그래밍", "AI/ML 기초", "소프트웨어 엔지니어링", "캡스톤 프로젝트"],
       "4학년": ["취업 준비", "포트폴리오 구축", "인턴십/현장실습"],
     },
-    certificates: ["정보처리기사", "TOEIC 800+", "AWS 자격증"],
+    certificates: ["정보처리기사", "AWS 공인 자격증"],
+    experience: ["개인 프로젝트·포트폴리오", "코딩테스트 준비(백준, 프로그래머스)", "오픈소스 기여"],
     internships: ["세종시 AI 스타트업", "청주 IT 기업 인턴", "KAIST 대덕 인턴"],
     steps: ["1학년: CS 기초 마스터", "2학년: 프로젝트 경험", "3학년: 코딩테스트 준비", "4학년: 취업"],
   },
@@ -97,7 +99,8 @@ export const JOBS_DATA: Record<string, JobData> = {
       "3학년": ["딥러닝", "NLP", "강화학습", "논문 읽기"],
       "4학년": ["석사 진학 또는 인턴십"],
     },
-    certificates: ["Python 데이터 분석 자격증", "Kaggle 대회"],
+    certificates: ["데이터분석 관련 자격(ADsP, SQLD 등)"],
+    experience: ["Kaggle 대회 참가", "연구실 세미나·논문 스터디", "GitHub 포트폴리오"],
     internships: ["KAIST 연구실 인턴", "대덕 공공기관 인턴"],
     steps: ["1학년: 수학 기초", "2학년: ML 입문", "3학년: 논문 리뷰", "4학년: 석사 진학"],
   },
@@ -114,7 +117,8 @@ export const JOBS_DATA: Record<string, JobData> = {
       "3학년": ["공정 시뮬레이션", "반도체 소자", "신소재", "VLSI 설계"],
       "4학년": ["캡스톤 프로젝트", "현장실습"],
     },
-    certificates: ["기사 자격증 준비", "반도체 관련 기술"],
+    certificates: ["전자·반도체 관련 산업기사/기사"],
+    experience: ["학부 연구실 실습", "반도체 관련 대외활동·공모전"],
     internships: ["SK하이닉스 인턴십", "삼성디스플레이"],
     steps: ["1학년: 기초과학", "2학년: 반도체 입문", "3학년: 실습 중심", "4학년: 취업"],
   },
@@ -131,7 +135,8 @@ export const JOBS_DATA: Record<string, JobData> = {
       "3학년": ["지방행정론", "정부예산론", "PSAT 준비"],
       "4학년": ["공무원 시험 준비"],
     },
-    certificates: ["PSAT", "한국사 자격증", "영어능력"],
+    certificates: ["한국사능력검정시험"],
+    experience: ["PSAT·공인 영어성적 준비", "모의 면접 스터디"],
     internships: ["세종시청 인턴", "중앙부처 인턴"],
     steps: ["1학년: 기초 공부", "2학년: 법령 학습", "3학년: PSAT 준비", "4학년: 필기+면접"],
   },
@@ -148,7 +153,8 @@ export const JOBS_DATA: Record<string, JobData> = {
       "3학년": ["교실경영", "임용고시 대비", "봉사활동"],
       "4학년": ["임용고시 합격", "교생실습"],
     },
-    certificates: ["교원자격증", "임용고시"],
+    certificates: ["교원자격증(중등 2급 정교사)", "임용고시 합격"],
+    experience: ["교육봉사", "방과후·멘토링 활동"],
     internships: ["충북 학교 교생실습"],
     steps: ["1학년: 교육학 기초", "2학년: 전공 심화", "3학년: 임용 준비", "4학년: 합격"],
   },
@@ -165,7 +171,8 @@ export const JOBS_DATA: Record<string, JobData> = {
       "3학년": ["전략경영론", "데이터 분석", "케이스 스터디"],
       "4학년": ["컨설팅 인턴십"],
     },
-    certificates: ["GMAT", "CPA 준비"],
+    certificates: ["GMAT 또는 관련 적성·어학 시험"],
+    experience: ["케이스 스터디 동아리", "인턴십 경험", "CPA 등 관련 자격 준비"],
     internships: ["컨설팅 펌 인턴", "기업 전략실 인턴"],
     steps: ["1학년: 경영 기초", "2학년: 함수 능력", "3학년: Case 분석", "4학년: 컨설팅펌"],
   },
@@ -182,6 +189,7 @@ export const JOBS_DATA: Record<string, JobData> = {
       "5~6학년": ["인턴/레지던트 준비"],
     },
     certificates: ["의사 국가고시", "전문의 자격"],
+    experience: ["임상실습", "학술 동아리·봉사활동"],
     internships: ["의과대학 임상실습", "병원 인턴"],
     steps: ["1학년: 기초과학", "2학년: 의학 입문", "3~4학년: 임상실습", "5~6학년: 전문의"],
   },

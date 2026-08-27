@@ -153,9 +153,19 @@ h1, h2, h3, h4 { color: var(--ink); letter-spacing: -0.01em; }
   color: var(--ink);
 }
 
-/* ---- Response pills ---- */
+/* ---- Response pills (radio-based) ---- */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.cc-response-label { flex: 1; display: block; cursor: pointer; }
 .cc-response {
-  flex: 1;
+  display: block;
   text-align: center;
   padding: 15px 6px;
   border-radius: 4px;
@@ -164,15 +174,35 @@ h1, h2, h3, h4 { color: var(--ink); letter-spacing: -0.01em; }
   font-weight: 600;
   color: var(--ink-soft);
   background: transparent;
-  cursor: pointer;
   transition: all 0.15s ease;
 }
-.cc-response:hover { border-color: var(--forest); color: var(--forest); }
-.cc-response.selected {
+.cc-response-label:hover .cc-response { border-color: var(--forest); color: var(--forest); }
+.cc-response-input:checked + .cc-response {
   border-color: var(--forest);
   background: var(--forest);
   color: var(--ivory);
   font-weight: 700;
+}
+.cc-response-input:focus-visible + .cc-response {
+  outline: 2px solid var(--forest);
+  outline-offset: 2px;
+}
+
+.cc-btn-plain {
+  font-weight: 700;
+  font-size: 14.5px;
+  color: var(--ink-soft);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 8px 0;
+}
+.cc-btn-plain:hover { color: var(--forest); }
+
+/* ---- Focus visibility ---- */
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 2px solid var(--forest);
+  outline-offset: 2px;
 }
 
 /* ---- Slider ---- */
